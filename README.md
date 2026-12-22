@@ -25,6 +25,7 @@ My LeetCode DSA practice
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0009-palindrome-number) |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
 ## Binary Search
 |  |
