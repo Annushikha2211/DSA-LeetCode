@@ -10,6 +10,7 @@ My LeetCode DSA practice
 | [0128-longest-consecutive-sequence](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0283-move-zeroes) |
+| [0560-subarray-sum-equals-k](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -20,6 +21,7 @@ My LeetCode DSA practice
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
+| [0560-subarray-sum-equals-k](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0560-subarray-sum-equals-k) |
 ## Math
 |  |
 | ------- |
@@ -40,4 +42,8 @@ My LeetCode DSA practice
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0128-longest-consecutive-sequence) |
+## Prefix Sum
+|  |
+| ------- |
+| [0560-subarray-sum-equals-k](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0560-subarray-sum-equals-k) |
 <!---LeetCode Topics End-->
