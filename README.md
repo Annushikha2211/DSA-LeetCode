@@ -7,6 +7,7 @@ My LeetCode DSA practice
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0128-longest-consecutive-sequence](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0283-move-zeroes) |
 ## Two Pointers
@@ -17,6 +18,7 @@ My LeetCode DSA practice
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
 ## Math
 |  |
@@ -34,4 +36,8 @@ My LeetCode DSA practice
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
