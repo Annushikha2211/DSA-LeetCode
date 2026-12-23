@@ -11,6 +11,7 @@ My LeetCode DSA practice
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0283-move-zeroes) |
 | [0560-subarray-sum-equals-k](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0560-subarray-sum-equals-k) |
+| [0704-binary-search](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0704-binary-search) |
 ## Two Pointers
 |  |
 | ------- |
@@ -31,6 +32,7 @@ My LeetCode DSA practice
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
+| [0704-binary-search](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
 | ------- |
