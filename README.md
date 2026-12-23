@@ -7,6 +7,7 @@ My LeetCode DSA practice
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0035-search-insert-position) |
 | [0128-longest-consecutive-sequence](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
@@ -32,6 +33,7 @@ My LeetCode DSA practice
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0268-missing-number) |
 | [0704-binary-search](https://github.com/Annushikha2211/DSA-LeetCode/tree/master/0704-binary-search) |
